@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- 虫めがねの中：3 本の帯（消してよい・迷う・消さない） -->
+  <circle cx="435" cy="428" r="286" fill="#FFFFFF" fill-opacity="0.06"/>
+  <rect x="236" y="272" width="373" height="75" rx="37.5" fill="#4DD173"/>
+  <rect x="236" y="396" width="298" height="75" rx="37.5" fill="#FF9E33"/>
+  <rect x="236" y="521" width="224" height="75" rx="37.5" fill="#8C8C99"/>
+  <!-- ピンクの輪と柄 -->
+  <circle cx="435" cy="428" r="286" fill="none" stroke="#F55C9E" stroke-width="67"/>
+  <line x1="655" y1="647" x2="822" y2="814" stroke="#F55C9E" stroke-width="104" stroke-linecap="round"/>
+</svg>

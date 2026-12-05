@@ -1,0 +1,33 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "extended-srgb:0.16000,0.16000,0.18000,1.00000",
+      "extended-srgb:0.07000,0.07000,0.08000,1.00000"
+    ]
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "glass": false,
+          "image-name": "glass.svg",
+          "name": "glass"
+        }
+      ],
+      "name": "Glass",
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.4
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}
